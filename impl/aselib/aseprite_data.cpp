@@ -29,7 +29,7 @@ aselib::AsepriteData::AsepriteData(std::filesystem::path const& file_name)
     loadFromStream(in, *this);
 }
 
-aselib::AsepriteData::AsepriteData(std::span<uint8_t> file_content)
+aselib::AsepriteData::AsepriteData(std::span<const uint8_t> file_content)
     : AsepriteData(file_content.data(), file_content.size())
 {
 }

@@ -12,7 +12,7 @@ namespace aselib {
 class AsepriteData {
 public:
     explicit AsepriteData(std::filesystem::path const& file_name);
-    explicit AsepriteData(std::span<uint8_t> file_content);
+    explicit AsepriteData(std::span<const uint8_t> file_content);
     AsepriteData(void const* file_content_ptr, size_t file_content_size);
 
     AsepriteHeader m_header {};
